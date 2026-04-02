@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Console Calculator Challenge</title>
+    </head>
+    <body>
+        <h1>Open Browser Console to use Calculator</h1>
+        <script>
+            function add(a, b) {
+                console.log("Addition =",a + b);
+            }
+            function subtract(a, b) {
+                console.log("Subtraction =",a - b);
+            }
+            function multiply(a, b) {
+                console.log("Multiplication =",a * b);
+            }
+            function divide(a, b) {
+                if (b === 0) {
+                    console.log("cannot Division by zero");
+                } else {
+                    console.log("Division =",a / b);
+                }
+            }
+            function modulus(a, b) {
+                console.log("Modules =",a % b);
+            }
+            function calculator(){
+                console.log("Calculator Functions:");
+                console.log("add(a, b)");
+                console.log("subtract(a, b)");
+                console.log("multiply(a, b)");
+                console.log("divide(a, b)");
+                console.log("modulus(a, b)");
+            }
+            calculator();
+        </script>
+    </body>
+</html>
